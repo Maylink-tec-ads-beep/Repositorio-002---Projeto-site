@@ -64,7 +64,7 @@ main {
 
 nav {
     display: flex;
-    flex-wrap: nowrap;
+    flex-wrap: wrap;
     justify-content: center;
     align-items: center;
     gap: 15px;
@@ -166,18 +166,6 @@ h2 {
     font-size: 1.6rem;
 
 
-}
-
-h3 {
-    color: var(--blue);
-    font-family: "Kavoon", serif;
-    font-size: 1.2rem;
-    font-weight: 400;
-}
-
-h3::before {
-    content: "✦ ";
-    color: var(--pink);
 }
 
 p, li {
@@ -314,6 +302,7 @@ section:hover {
 
 .habilidades-grid{
     display: grid;
+    align-items: start;
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 22px;
     margin-top: 25px;
@@ -343,7 +332,6 @@ section:hover {
 
 .habilidade-card:hover {
     transform: translateY(-5px);
-    rotate: 0deg;
     box-shadow: 8px 8px 0 var(--purple);
     border-color: var(--purple);
 }
@@ -382,7 +370,6 @@ section:hover {
     color: var(--blue);
 
     font-family: "Mali", cursive;
-    color: var(--blue);
     font-size: 0.9rem;
     font-weight: 600;
 
@@ -531,11 +518,8 @@ img {
     .habilidade-card summary{
         padding: 15px;
     }
-}
 
-@media (max-width: 600px) {
-
-    body {
+     body {
         padding: 15px;
         background-attachment: scroll;
     }
@@ -551,9 +535,7 @@ img {
     h2 {
         font-size: 1.3rem;
     }
-}
 
-@media (max-width: 600px) {
     nav {
         gap: 8px;
         padding: 8px;
@@ -571,8 +553,8 @@ img {
     section {
         padding: 15px;
     }
-}
 
+}
 
 /* =================================
    10. ACESSIBILIDADE
