@@ -20,7 +20,7 @@
 }
 
 body {
-    background-image: url("imagens/fundo-site.svg");
+    background-image: url("imagens/fundo-site-novo.svg");
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
@@ -105,12 +105,12 @@ nav a:hover {
 
 nav a:focus-visible,
 a.voltar:focus-visible,
-.contato-card:focus-visible, .botao:focus-visible {
+.contato-card:focus-visible{
     outline: 3px solid var(--pink);
     outline-offset: 4px;
 }
 
-a.voltar, .botao {
+a.voltar {
     display: block;
     width: fit-content;
 
@@ -130,7 +130,7 @@ a.voltar, .botao {
     transition: transform 0.2s ease, background-color 0.2s ease, color 0.2s ease;
 }
 
-a.voltar:hover, .botao:hover {
+a.voltar:hover {
     background-color: var(--purple);
     color: var(--white);
     transform: translateY(-3px);
@@ -169,7 +169,7 @@ header {
 }
 
 .adesivo-2 {
-    width: 80px;
+    width: 100px;
     top: -20px;
     right: -20px;
     rotate: -15deg;
@@ -178,6 +178,7 @@ header {
 
 .adesivo-3 {
     width: 80px;
+    height: auto;
     bottom: -20px;
     left: -20px;
     rotate: -15deg;
@@ -197,6 +198,7 @@ header {
 
 .adesivo-5 {
     width: 80px;
+    height: auto;
     bottom: -20px;
     right: -20px;
     rotate: 15deg;
@@ -330,15 +332,6 @@ section:hover {
     transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
 
-.contato-icone {
-    font-size: 2rem;
-}
-
-.contato-icone-img {
-    width: 56px;
-    height: 56px;
-}
-
 .contato-titulo {
     font-family: "Kavoon", serif;
     color: var(--purple);
@@ -416,9 +409,10 @@ section:hover {
     display: none;
 }
 
-.habilidade-icon {
-    font-size: 2rem;
-    color: var(--purple);
+.habilidade-icone-img {
+    
+    width: 52px;
+    height: 52px;
 }
 
 .habilidade-nome {
@@ -485,27 +479,27 @@ section:hover {
 }
 
 .hotelaria {
-    border-top: 5px solid var(--lilac);
+    border-top: 5px solid var(--pink);
 }
 
 .tecnologia {
-    border-top: 5px solid var(--pink);
+    border-top: 5px solid var(--blue-light);
 }
 
 .hardskills {
-    border-top: 5px solid var(--pink-light);
+    border-top: 5px solid var(--blue-light);
 }
 
 .comunicacao {
-    border-top: 5px solid var(--blue);
+    border-top: 5px solid var(--pink);
 }
 
 .organizacao {
-    border-top: 5px solid var(--lilac);
+    border-top: 5px solid var(--pink);
 }
 
 .resolucao-de-problemas {
-    border-top: 5px solid var(--pink);
+    border-top: 5px solid var(--blue-light);
 }
 
 .dica-habilidades {
