@@ -161,6 +161,7 @@ header {
 }
 
 .adesivo-1 {
+    width: 100px;
     top: -20px;
     left: -40px;
     rotate: 15deg;
@@ -168,6 +169,7 @@ header {
 }
 
 .adesivo-2 {
+    width: 80px;
     top: -20px;
     right: -20px;
     rotate: -15deg;
@@ -175,6 +177,7 @@ header {
 }
 
 .adesivo-3 {
+    width: 80px;
     bottom: -20px;
     left: -20px;
     rotate: -15deg;
@@ -193,6 +196,7 @@ header {
 }
 
 .adesivo-5 {
+    width: 80px;
     bottom: -20px;
     right: -20px;
     rotate: 15deg;
