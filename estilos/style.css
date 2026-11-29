@@ -110,7 +110,8 @@ a.voltar:focus-visible,
     outline-offset: 4px;
 }
 
-a.voltar {
+a.voltar, .botao-github, .botao {
+    
     display: block;
     width: fit-content;
 
@@ -130,7 +131,7 @@ a.voltar {
     transition: transform 0.2s ease, background-color 0.2s ease, color 0.2s ease;
 }
 
-a.voltar:hover {
+a.voltar:hover, .botao-github:hover, .botao:hover {
     background-color: var(--purple);
     color: var(--white);
     transform: translateY(-3px);
@@ -410,9 +411,9 @@ section:hover {
 }
 
 .habilidade-icone-img {
-    
-    width: 52px;
-    height: 52px;
+
+    width: 50px;
+    height: 50px;
 }
 
 .habilidade-nome {
