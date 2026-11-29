@@ -105,12 +105,12 @@ nav a:hover {
 
 nav a:focus-visible,
 a.voltar:focus-visible,
-.contato-card:focus-visible {
+.contato-card:focus-visible, .botao:focus-visible {
     outline: 3px solid var(--pink);
     outline-offset: 4px;
 }
 
-a.voltar {
+a.voltar, .botao {
     display: block;
     width: fit-content;
 
@@ -130,7 +130,7 @@ a.voltar {
     transition: transform 0.2s ease, background-color 0.2s ease, color 0.2s ease;
 }
 
-a.voltar:hover {
+a.voltar:hover, .botao:hover {
     background-color: var(--purple);
     color: var(--white);
     transform: translateY(-3px);
@@ -139,6 +139,64 @@ a.voltar:hover {
 header {
     text-align: center;
     padding: 25px 10px;
+
+    position: relative;
+}
+
+.avatar {
+    margin: 0 auto 15px;
+    width: 160px;
+    height: 160px;
+    border-radius: 50%;
+    border: 3px solid var(--purple);
+    box-shadow: 3px 3px 0 var(--blue-light);
+    rotate: -5deg;
+}
+
+.adesivo {
+    position: absolute;
+    width: 120px;
+    height: 120px;
+    pointer-events: none;
+}
+
+.adesivo-1 {
+    top: -20px;
+    left: -40px;
+    rotate: 15deg;
+    animation: flutuar 3s ease-in-out infinite;
+}
+
+.adesivo-2 {
+    top: -20px;
+    right: -20px;
+    rotate: -15deg;
+    animation: flutuar 3s ease-in-out infinite;
+}
+
+.adesivo-3 {
+    bottom: -20px;
+    left: -20px;
+    rotate: -15deg;
+    animation: flutuar 3s ease-in-out infinite;
+}
+
+.adesivo-4 {
+    width: 160px;
+    height: auto;
+   
+    top: 8px;
+    left: 50%;
+    translate: -50% 0;
+    rotate: -6deg;
+    z-index: 1;
+}
+
+.adesivo-5 {
+    bottom: -20px;
+    right: -20px;
+    rotate: 15deg;
+    animation: flutuar 3s ease-in-out infinite;
 }
 
 h1 {
@@ -508,6 +566,8 @@ img {
 ================================= */
 
 @media (max-width: 600px) {
+    display: none;
+
     .habilidades-grid {
         grid-template-columns: 1fr;
         gap: 15px;
